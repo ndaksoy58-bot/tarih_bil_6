@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Osmanlı Eğitim Kurumları</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+ body{font-family:system-ui;background:#eef2f3;margin:0;padding:20px;}
+ h1{text-align:center;}
+ .wrap{max-width:800px;margin:0 auto;}
+ .item{background:#fff;padding:15px;border-radius:12px;margin-bottom:12px;
+       box-shadow:0 2px 6px rgba(0,0,0,.1);cursor:pointer;}
+ .title{font-weight:700;font-size:1.1rem;}
+ .content{display:none;margin-top:8px;font-size:.95rem;}
+</style>
+</head>
+<body>
+
+<h1>Osmanlı Eğitim Kurumları</h1>
+<p style="text-align:center;">Kartlara tıklayarak kısa açıklamaları açabilirsin.</p>
+
+<div class="wrap">
+
+ <div class="item" onclick="openBox(this)">
+   <div class="title">Sıbyan Mektepleri</div>
+   <div class="content">
+     Osmanlı’da temel eğitimin verildiği okullardır. Okuma–yazma ve din bilgisi öğretilir. 
+     Her mahallede bulunur. :contentReference[oaicite:7]{index=7}
+   </div>
+ </div>
+
+ <div class="item" onclick="openBox(this)">
+   <div class="title">Medreseler</div>
+   <div class="content">
+     İleri düzey eğitim kurumlarıdır. Fıkıh, matematik, astronomi ve dil dersleri verilir. 
+     Kadı ve müderris yetiştirilir. :contentReference[oaicite:8]{index=8}
+   </div>
+ </div>
+
+ <div class="item" onclick="openBox(this)">
+   <div class="title">Enderun</div>
+   <div class="content">
+     Saray içindeki seçkin okul olup devlet adamı yetiştirir. 
+     Devşirmeler arasından yetenekli olanlar burada eğitilir ve üst görevlere getirilir. :contentReference[oaicite:9]{index=9}
+   </div>
+ </div>
+
+ <div class="item" onclick="openBox(this)">
+   <div class="title">Şehzade Eğitimi</div>
+   <div class="content">
+     Şehzadeler önce sarayda temel eğitim alır, sonra sancaklara gönderilerek yönetim tecrübesi kazanırlar. 
+     Eğitime lalalar eşlik eder. :contentReference[oaicite:10]{index=10}
+   </div>
+ </div>
+
+</div>
+
+<script>
+function openBox(el){
+  const c=el.querySelector(".content");
+  c.style.display=c.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>
